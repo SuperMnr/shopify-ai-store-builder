@@ -1,0 +1,12 @@
+{
+  "name": "shopify-ai-store-builder",
+  "private": true,
+  "scripts": {
+    "auth": "shopify store auth",
+    "dev": "shopify theme dev",
+    "push": "shopify theme push --unpublished"
+  },
+  "dependencies": {
+    "@shopify/cli": "latest"
+  }
+}
