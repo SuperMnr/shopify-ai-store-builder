@@ -21,13 +21,13 @@ Copy your store domain after signup (e.g. `your-brand.myshopify.com`).
 ### Easy Way (No terminal commands to memorize)
 Open **Claude Code**, **Codex**, or **Antigravity** anywhere and paste:
 ```text
-Clone https://github.com/YOUR_USERNAME/shopify-ai-store-builder into ./my-shopify-store, run npm install inside it, and tell me the exact command to cd into that folder and restart my agent.
+Clone https://github.com/SuperMnr/shopify-ai-store-builder into ./my-shopify-store, run npm install inside it, and tell me the exact command to cd into that folder and restart my agent.
 ```
 Then run the `cd my-shopify-store` command it gives you and restart your AI agent inside that folder so the Shopify MCP server loads cleanly.
 
 ### Manual Way (30 seconds)
 ```bash
-git clone https://github.com/YOUR_USERNAME/shopify-ai-store-builder.git
+git clone https://github.com/SuperMnr/shopify-ai-store-builder.git
 cd shopify-ai-store-builder
 npm install
 npx shopify store auth --store your-brand.myshopify.com
